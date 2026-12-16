@@ -14,7 +14,7 @@ Use it for SEO rank tracking, SERP monitoring, ad intelligence, market research 
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Brave Search API](#brave-search-api) | `/v2/brave/search` | 1 | Access the Brave search engine results directly through our efficient Piloterr service for reliable data scraping. |
+| [Brave Search API](#brave-search-api) | `/v2/brave/search` | 100 | Access the Brave search engine results directly through our efficient Piloterr service for reliable data scraping. |
 
 ## Table of contents
 
@@ -46,7 +46,7 @@ pip install requests        # Python
 
 Access the Brave search engine results directly through our efficient Piloterr service for reliable data scraping.
 
-`GET | POST https://api.piloterr.com/v2/brave/search` · **1 credit per request** · [Full reference](https://app.piloterr.com/openapi)
+`GET | POST https://api.piloterr.com/v2/brave/search` · **100 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
 ### Request parameters
 
@@ -215,7 +215,7 @@ No. Piloterr handles rendering, proxy rotation and retries on its side. You only
 
 ### How much does a request cost?
 
-Credits per call: `/v2/brave/search` **1**. See the [Piloterr website](https://www.piloterr.com) for plans.
+Credits per call: `/v2/brave/search` **100**. See the [Piloterr website](https://www.piloterr.com) for plans.
 
 ### What data does the Brave API return?
 
